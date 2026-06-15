@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — Hey Ania</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 24px;
+    color: #1a1a2e; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e8e8f0; background: #0e0e1a; } }
+  h1 { color: #a855f7; } h2 { color: #FF1B8D; margin-top: 1.6em; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 0.95em; }
+  th, td { border: 1px solid #8884; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #a855f733; }
+  code { background: #8882; padding: 1px 5px; border-radius: 4px; }
+  .muted { opacity: 0.7; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>Política de Privacidade — Hey Ania</h1>
+<p class="muted"><strong>Última atualização: 11 de junho de 2026</strong></p>
+<p>A Hey Ania ("aplicativo", "app", "nós") é um reprodutor de avatares animados (<code>.ania</code>)
+com assistente de voz. Esta política descreve quais dados o app coleta, como usa e com quem
+compartilha. Resumo: <strong>coletamos o mínimo, não vendemos seus dados e não exibimos anúncios.</strong></p>
+<p class="muted">Contato do desenvolvedor: <strong>robson.pereira@firebee.com.br</strong> · Ania Models.</p>
+
+<h2>1. Dados que coletamos</h2>
+<table>
+<tr><th>Dado</th><th>Quando</th><th>Finalidade</th><th>Onde fica</th></tr>
+<tr><td>E-mail e nome do perfil Google</td><td>Se você fizer login com Google (opcional)</td><td>Autenticar a conta e liberar sua biblioteca</td><td>Enviado ao nosso backend; token guardado com segurança no dispositivo</td></tr>
+<tr><td>Token de notificação push (FCM)</td><td>Se ativar notificações (opcional)</td><td>Entregar notificações/comandos ao avatar</td><td>Nosso backend / serviço de push</td></tr>
+<tr><td>Áudio do microfone</td><td>Só com o assistente de voz ativo</td><td>Reconhecer fala e sincronizar a boca do avatar</td><td>Processado no dispositivo; não é gravado nem armazenado (salvo se você escolher um STT em nuvem)</td></tr>
+<tr><td>Imagem da câmera</td><td>Só no modo "avatar sobre a câmera"</td><td>Compor o avatar sobre o vídeo e capturar mídia que você salva</td><td>Processada no dispositivo; mídias ficam só no seu aparelho</td></tr>
+<tr><td>Dados de compra</td><td>Se comprar um avatar</td><td>Processar o pagamento</td><td>Tratados por Stripe/Efí; não armazenamos número de cartão</td></tr>
+<tr><td>Arquivos de avatar e configurações</td><td>Uso normal</td><td>Reproduzir e personalizar avatares</td><td>No seu dispositivo</td></tr>
+</table>
+<p>Não coletamos localização, contatos nem identificadores de publicidade. <strong>Não há anúncios</strong>
+e o Google Analytics do Firebase está <strong>desativado</strong>.</p>
+
+<h2>2. Como usamos os dados</h2>
+<p>Autenticar e dar acesso à sua biblioteca; operar o assistente de voz; processar compras que
+você iniciar; entregar notificações/comandos que você ativou. Não usamos seus dados para
+publicidade, perfilamento ou venda a terceiros.</p>
+
+<h2>3. Compartilhamento com terceiros</h2>
+<p>Apenas com prestadores necessários: <strong>Google</strong> (Sign-In e, se ativado, FCM / STT em
+nuvem), <strong>Stripe</strong> e <strong>Efí (PIX)</strong> para pagamentos, e nosso <strong>backend</strong>
+para autenticação, licenças e configuração de avatares. Não vendemos dados pessoais.</p>
+
+<h2>4. Permissões e por quê</h2>
+<ul>
+<li><strong>Microfone</strong> — assistente de voz / lip-sync (só quando ativo).</li>
+<li><strong>Câmera</strong> — modo avatar sobre a câmera (só quando aberto).</li>
+<li><strong>Notificações</strong> — alertas e comandos remotos (opcional).</li>
+<li><strong>Sobrepor a outros apps</strong> — avatar flutuante.</li>
+<li><strong>Iniciar no boot</strong> — restaurar o avatar flutuante após reiniciar (se ativar).</li>
+</ul>
+<p>Você pode revogar qualquer permissão nas Configurações do Android.</p>
+
+<h2>5. Retenção e segurança</h2>
+<p>Tokens ficam criptografados no dispositivo (Android Keystore). Áudio do microfone não é
+persistido. Transmissões usam HTTPS/TLS. O logout remove o token do dispositivo.</p>
+
+<h2>6. Crianças</h2>
+<p>O app não é direcionado a menores de 13 anos e não coleta intencionalmente dados de crianças.</p>
+
+<h2>7. Seus direitos (LGPD/GDPR)</h2>
+<p>Você pode solicitar acesso, correção ou exclusão dos seus dados pelo e-mail de contato. Para
+excluir a conta e os dados associados, escreva para o e-mail abaixo.</p>
+
+<h2>8. Alterações</h2>
+<p>Podemos atualizar esta política; a data no topo indica a última revisão.</p>
+
+<h2>9. Contato</h2>
+<p><strong>Ania Models</strong> — robson.pereira@firebee.com.br</p>
+</body>
+</html>
